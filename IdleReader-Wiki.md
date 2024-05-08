@@ -9,3 +9,4 @@ Table of Contents:
 - IQ Growth
 - Concurrent Reading
 - Auction
+- FAQs
