@@ -14,6 +14,12 @@ Double click the executable downloaded from the <a href="">release</a> page.
 For best experience, run it with `Windows Terminal`. Start Windows Terminal and simply call the executable downloaded.
 Please see <a href="https://github.com/Soapalin/IdleReader/wiki/Installing-Windows-Terminal">Windows Terminal Installation Guide</a> if you haven't yet. Note that Windows Terminal should be the default terminal on Windows 11 so you won't need to do that.
 
+To run the game, run `Windows Terminal` and you can simply call the `.exe` file. Make sure that you are in the right directory.
+
+```
+Windows Terminal>IdleReader.exe
+```
+
 Otherwise if you just want to run the game as is, just double click on the executable. It will run it on `cmd.exe` window by default on most systems, and you won't be formatted the best (as cmd.exe does not support emojis and some special characters). 
 
 # Start your journey on IdleReader
