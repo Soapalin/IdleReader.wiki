@@ -2,9 +2,9 @@ Table of Contents:
 
 * Installation
 * Getting Started
-* Bookshop
-* Knowledge Growth
-* IQ Growth
-* Concurrent Reading
-* Auction
-* FAQs
+* Bookshop (WIP)
+* Knowledge Growth (WIP)
+* IQ Growth (WIP)
+* Concurrent Reading (WIP)
+* Auction (WIP)
+* FAQs (WIP)
