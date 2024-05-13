@@ -19,9 +19,17 @@ Otherwise if you just want to run the game as is, just double click on the execu
 # Start your journey on IdleReader
 
 Once you started the program, you should see the save menu. Create your character and you will be asked your favourite book.
-Note that you won't be able to change this (yet), so choose wisely. Once that's done, the game will redirect you to your dashboard.
+Note that you won't be able to change this (yet), so choose wisely. 
 
-You will see that your favourite book will appear in your Current Read. It is being read in the background. Upon completion, your Knowledge Points and IQ Points will increase.
+![image](https://github.com/Soapalin/IdleReader/assets/46849667/a4ac596e-8058-4ea5-a04a-71ae5ba09a7b)
+
+
+Once that's done, the game will redirect you to your dashboard.
+
+![image](https://github.com/Soapalin/IdleReader/assets/46849667/b0ad2945-1016-4a60-8af1-ebb309ed1653)
+
+
+You will see that your favourite book will appear in your Current Reads. It is being read in the background. Upon completion, your Knowledge Points and IQ Points will increase.
 
 Two important pieces of information:
 
