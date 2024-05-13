@@ -31,7 +31,7 @@ Once that's done, the game will redirect you to your dashboard.
 
 You will see that your favourite book will appear in your Current Reads. It is being read in the background. Upon completion, your Knowledge Points and IQ Points will increase.
 
-Two important pieces of information:
+**_Two important pieces of information:_**
 
 - Knowledge Points increases on re-reads. Knowledge Points are used to purchase new books in the Bookshop. 
 
